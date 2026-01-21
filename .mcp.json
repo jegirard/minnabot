@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "apple-events": {
+      "command": "node",
+      "args": [
+        "/Users/johngirard/projects/fradser/mcp-server-apple-events/bin/run.cjs"
+      ]
+    },
+    "mac-messages": {
+      "command": "mac-messages-mcp",
+      "args": []
+    }
+  }
+}
